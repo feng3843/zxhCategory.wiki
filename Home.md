@@ -1,14 +1,14 @@
-# Welcome to the zxhCategory wiki!
-# # Uncomment this line to define a global platform for your project
-#  platform :ios, ‘8.0’
+###  Welcome to the zxhCategory wiki!
+### Uncomment this line to define a global platform for your project
+###  platform :ios, ‘8.0’
 
-## pod 'RDVTabBarController' , '~> 1.1.9'
-## pod 'SDWebImage'
-## pod 'AFNetworking', '~> 3.0'
-## pod 'MJExtension'
-## pod 'MJRefresh'
-## pod 'MBProgressHUD'
-## pod 'IQKeyboardManager', '~> 4.0.2'
+###  pod 'RDVTabBarController' , '~> 1.1.9'
+###  pod 'SDWebImage'
+###  pod 'AFNetworking', '~> 3.0'
+###  pod 'MJExtension'
+###  pod 'MJRefresh'
+###  pod 'MBProgressHUD'
+###  pod 'IQKeyboardManager', '~> 4.0.2'
 
 
 1. ### Masonry   AUTO代码创建UI
